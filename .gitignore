@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.nostra/
+nostra-*.json
+nostra-*.html
+*.db
